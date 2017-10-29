@@ -68,7 +68,7 @@ Now we need the ABI code that represents your argument (the payout addresses).
 
 ![img](https://i.imgur.com/txKP14s.png)
 
-### 16. In Remix, click the "Debug" button next to your contract creation code.
+### 16. In Remix, click the "Debug" button next to the contract creation code
 
 ![img](https://i.imgur.com/v9Wjojj.png)
 
