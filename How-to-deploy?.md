@@ -4,6 +4,10 @@
 2. Use MyEtherWallet (MEW) to deploy the code to the Ethereum Virtual Machine
 3. Test it!
 
+### I would follow https://github.com/bartwr/MinerDAO/wiki/How-to-deploy-via-MetaMask-&-Remix%3F
+
+____
+
 For detailed information, see below.
 
 ## Convert Solidity code to bytecode using Atom
