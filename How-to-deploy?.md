@@ -56,7 +56,11 @@ Left from the "Create" button, full in an array of payout addresses. In example:
 
 ![Result](https://i.imgur.com/BQx8u0i.png)
 
-7. 
+7. Click "Debug" button, next to constructor call
+
+![img](https://i.imgur.com/S0JqNib.png)
+
+8. 
 
 ## Use MyEtherWallet to deploy the code to Ethereum
 
@@ -70,4 +74,6 @@ Left from the "Create" button, full in an array of payout addresses. In example:
 
 ![Login with private key](https://i.imgur.com/oFRPDH6.png)
 
-4. Copy 
+4. Copy call data
+
+![Call data](https://i.imgur.com/RzuPTGQ.png)
