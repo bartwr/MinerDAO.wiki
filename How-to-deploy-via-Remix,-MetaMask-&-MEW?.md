@@ -56,7 +56,9 @@ You can find the compiler version in the Settings of Remix:
 
 ![First row](https://i.imgur.com/UDKPPz8.png)
 
-### 14. Select "Optimization" -> `Disabled` (as this matches your Remix settings)
+### 14. Select "Optimization" -> `Disabled`
+
+This matches your Remix settings.
 
 ### 15. Enter the Solidity code exactly as in the Remix editor
 
@@ -65,8 +67,6 @@ You now have something like this:
 ![Screenshot of half filled in form](https://i.imgur.com/yZtpAua.png)
 
 Now we need the ABI code that represents your argument (the payout addresses).
-
-![img](https://i.imgur.com/txKP14s.png)
 
 ### 16. In Remix, click the "Debug" button next to the contract creation code
 
