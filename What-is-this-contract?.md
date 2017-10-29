@@ -1,6 +1,6 @@
 This contract does one simple thing on execution:
 
-**If there's more than 0.2 ETH on the address -> Pay out to defined addresses**
+> **If there's more than 0.2 ETH on the address -> Pay out to defined addresses**
 
 The addresses are defined at time of deployment of the contract.
 
