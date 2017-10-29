@@ -36,19 +36,19 @@ You now see the tranaction page:
 
 ### 9. Click on the address of the created contract.
 
-### 11. Click the "Contract Code" tab.
+### 10. Click the "Contract Code" tab.
 
 ![Contract code tab](https://i.imgur.com/xXQW4wO.png)
 
-### 12. Click the "Verify and publish" link. You will see this page:
+### 11. Click the "Verify and publish" link. You will see this page:
 
 ![img](https://i.imgur.com/tZ6vMwn.png)
 
-### 13. Fill in contract name
+### 12. Fill in contract name
 
 In example: `MiningDAO`.
 
-### 14. Fill in the compiler version you used.
+### 13. Fill in the compiler version you used.
 
 You can find the compiler version in the Settings of Remix:
 
@@ -56,9 +56,9 @@ You can find the compiler version in the Settings of Remix:
 
 ![First row](https://i.imgur.com/UDKPPz8.png)
 
-### 15. Select "Optimization" -> `Disabled` (as this matches your Remix settings)
+### 14. Select "Optimization" -> `Disabled` (as this matches your Remix settings)
 
-### 16. Enter the Solidity code exactly as in the Remix editor
+### 15. Enter the Solidity code exactly as in the Remix editor
 
 You now have something like this:
 
@@ -68,15 +68,15 @@ Now we need the ABI code that represents your argument (the payout addresses).
 
 ![img](https://i.imgur.com/txKP14s.png)
 
-### 18. In Remix, click the "Debug" button next to your contract creation code.
+### 16. In Remix, click the "Debug" button next to your contract creation code.
 
 ![img](https://i.imgur.com/v9Wjojj.png)
 
-### 19. Copy the 'Call data'
+### 17. Copy the 'Call data'
 
 ![img](https://i.imgur.com/l5ggrz5.png)
 
-### 20. Now only copy the last part of that call data
+### 18. Now only copy the last part of that call data
 
 Start from the zero's at the end. In example, you have:
 
@@ -86,9 +86,9 @@ Then your ABI code (representation of constructor arguments) is:
 
 `00000000000000000000000000000000000000000000000000000000000000200000000000000000000000000000000000000000000000000000000000000001000000000000000000000000b38dc6a1a4de7ceb0ede9f2310df70dda8638e34`
 
-21. In MEW, paste the ABI code
+19. In MEW, paste the ABI code
 
-22. Click the "Verify & Publish" button
+20. Click the "Verify & Publish" button
 
 ![img](https://i.imgur.com/2YZhE2h.png)
 
