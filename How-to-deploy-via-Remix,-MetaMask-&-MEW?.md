@@ -103,3 +103,5 @@ ____
 Hooray! Now you just deployed _and_ verified the contract. On your contract page you now have an extra tab: "Source code". See https://ropsten.etherscan.io/address/0x1fd1476974679f30abd99b97a63c30e1137d2ddf for an example.
 
 ![img](https://i.imgur.com/LimOhaC.png)
+
+### Now you can [use this contract](https://github.com/bartwr/MinerDAO/wiki/Using-this-contract)
