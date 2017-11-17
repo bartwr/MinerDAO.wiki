@@ -30,7 +30,7 @@ If you look into your MetaMask wallet, you now see the contract createion transa
 
 ![Created contract](https://i.imgur.com/xW7AQNB.png)
 
-You now see the tranaction page:
+You now see the transaction page:
 
 ![img](https://i.imgur.com/ZLecrYh.png)
 
